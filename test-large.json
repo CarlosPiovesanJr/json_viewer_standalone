@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "João Silva",
+      "email": "joao@example.com",
+      "profile": {
+        "age": 30,
+        "address": {
+          "street": "Rua das Flores, 123",
+          "city": "São Paulo",
+          "zipCode": "01234-567",
+          "coordinates": {
+            "lat": -23.5505,
+            "lng": -46.6333
+          }
+        },
+        "preferences": {
+          "theme": "dark",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "sms": true
+          },
+          "language": "pt-BR"
+        }
+      },
+      "orders": [
+        {
+          "id": "ord-001",
+          "date": "2024-01-15",
+          "items": [
+            {
+              "productId": "prod-123",
+              "name": "Produto A",
+              "quantity": 2,
+              "price": 29.99
+            },
+            {
+              "productId": "prod-456",
+              "name": "Produto B", 
+              "quantity": 1,
+              "price": 49.99
+            }
+          ],
+          "shipping": {
+            "method": "express",
+            "cost": 15.00,
+            "tracking": "ABC123456789"
+          },
+          "total": 124.97
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Maria Santos",
+      "email": "maria@example.com",
+      "profile": {
+        "age": 25,
+        "address": {
+          "street": "Av. Principal, 456",
+          "city": "Rio de Janeiro",
+          "zipCode": "20000-000",
+          "coordinates": {
+            "lat": -22.9068,
+            "lng": -43.1729
+          }
+        },
+        "preferences": {
+          "theme": "light",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "sms": false
+          },
+          "language": "pt-BR"
+        }
+      },
+      "orders": []
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-123",
+      "name": "Produto A",
+      "description": "Descrição detalhada do produto A",
+      "category": {
+        "id": "cat-001",
+        "name": "Categoria Principal",
+        "parent": null
+      },
+      "pricing": {
+        "basePrice": 29.99,
+        "discounts": [
+          {
+            "type": "percentage",
+            "value": 10,
+            "validUntil": "2024-12-31"
+          }
+        ],
+        "currency": "BRL"
+      },
+      "inventory": {
+        "stock": 100,
+        "reserved": 5,
+        "available": 95,
+        "warehouses": [
+          {
+            "id": "wh-001",
+            "location": "São Paulo",
+            "quantity": 60
+          },
+          {
+            "id": "wh-002", 
+            "location": "Rio de Janeiro",
+            "quantity": 35
+          }
+        ]
+      },
+      "metadata": {
+        "tags": ["popular", "bestseller"],
+        "attributes": {
+          "color": "blue",
+          "size": "M",
+          "material": "cotton"
+        }
+      }
+    }
+  ],
+  "analytics": {
+    "pageViews": {
+      "today": 1245,
+      "thisWeek": 8760,
+      "thisMonth": 34520,
+      "breakdown": {
+        "desktop": 0.6,
+        "mobile": 0.35,
+        "tablet": 0.05
+      }
+    },
+    "sales": {
+      "today": {
+        "orders": 23,
+        "revenue": 2875.50
+      },
+      "thisWeek": {
+        "orders": 156,
+        "revenue": 19834.25
+      },
+      "topProducts": [
+        {
+          "productId": "prod-123",
+          "sales": 45,
+          "revenue": 1349.55
+        }
+      ]
+    }
+  },
+  "configuration": {
+    "api": {
+      "version": "v2",
+      "baseUrl": "https://api.example.com",
+      "endpoints": {
+        "users": "/users",
+        "products": "/products",
+        "orders": "/orders"
+      },
+      "rateLimit": {
+        "requests": 1000,
+        "window": "1hour"
+      }
+    },
+    "features": {
+      "enableNewUI": true,
+      "enableAnalytics": true,
+      "maintenanceMode": false,
+      "experimentalFeatures": [
+        "aiRecommendations",
+        "voiceSearch"
+      ]
+    }
+  }
+}
